@@ -1,5 +1,4 @@
 package com.demo.entity;
-
 import javax.persistence.Column;
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
@@ -13,6 +12,7 @@ public class Registration {
 	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
+
 	private long id; 
 	
 	@Column(name = "full_name",nullable = false, length = 100)
